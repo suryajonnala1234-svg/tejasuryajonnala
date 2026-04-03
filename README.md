@@ -30,7 +30,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-tejasuryajonnala-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/tejasuryajonnala/)
 
-[![GeeksforGeeks](https://www.geeksforgeeks.org/profile/tejasuryaqr4x?tab=activity)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/tejasuryaqr4x)
 
 ---
 
@@ -49,12 +49,6 @@
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=suryajonnala1234-svg\&show_icons=true\&theme=tokyonight)
 
 ---
 
