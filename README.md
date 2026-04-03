@@ -22,9 +22,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Teja%20Surya%20Jonnala-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/teja-surya-jonnala-646051316/)
 
+[![Email](https://img.shields.io/badge/Email-suryajonnala1234%40gmail.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:suryajonnala1234@gmail.com)
+
+---
+
+## 🧠 Coding Profiles
+
 [![LeetCode](https://img.shields.io/badge/LeetCode-tejasuryajonnala-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/tejasuryajonnala/)
 
-[![Email](https://img.shields.io/badge/Email-suryajonnala1234%40gmail.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:suryajonnala1234@gmail.com)
+[![GeeksforGeeks](https://www.geeksforgeeks.org/profile/tejasuryaqr4x?tab=activity)
 
 ---
 
@@ -37,6 +43,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge\&logo=mysql\&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
@@ -47,7 +54,7 @@
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=suryajonnala1234-svg\&show_icons=true\&theme=tokyonight\&cache_seconds=1800)
+![Stats](https://github-readme-stats.vercel.app/api?username=suryajonnala1234-svg\&show_icons=true\&theme=tokyonight)
 
 ---
 
