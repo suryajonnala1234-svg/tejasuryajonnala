@@ -18,10 +18,13 @@
 
 ---
 
-## 📫 Contact Me
+## 📫 Connect with me
 
-* 📧 [suryajonnala1234@gmail.com](mailto:suryajonnala1234@gmail.com)
-* 💼 https://www.linkedin.com/in/teja-surya-jonnala-646051316/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Teja%20Surya%20Jonnala-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/teja-surya-jonnala-646051316/)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-tejasuryajonnala-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/tejasuryajonnala/)
+
+[![Email](https://img.shields.io/badge/Email-suryajonnala1234%40gmail.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:suryajonnala1234@gmail.com)
 
 ---
 
@@ -30,6 +33,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=java\&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
@@ -41,15 +45,9 @@
 
 ---
 
-## 🧠 LeetCode
-
-🔗 https://leetcode.com/u/tejasuryajonnala/
-
----
-
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=suryajonnala1234-svg\&show_icons=true\&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=suryajonnala1234-svg\&show_icons=true\&theme=tokyonight\&cache_seconds=1800)
 
 ---
 
